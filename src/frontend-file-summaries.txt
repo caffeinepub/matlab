@@ -1,0 +1,9 @@
+{
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for searching words and fetching partial matches from the backend dictionary with infinite stale time for offline caching.",
+  "frontend/src/App.tsx": "Main application component with warm educational theme, search functionality, suggestions, and results display with smooth animations and offline-first design.",
+  "frontend/src/components/SearchBar.tsx": "Reusable search input component with auto-focus, clear button, loading state, and smooth focus animations using shadcn Input.",
+  "frontend/src/components/ResultDisplay.tsx": "Component displaying search results with English word prominently and Hindi translation in Devanagari script with proper font support and loading/error states.",
+  "frontend/src/components/SuggestionList.tsx": "Component showing clickable word suggestions below search bar with hover effects and staggered animations.",
+  "frontend/src/index.css": "Global styles with warm amber/orange color palette in OKLCH, Noto Sans Devanagari font for Hindi text, and custom animation keyframes for smooth transitions.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with warm educational color tokens, Inter and Noto Sans Devanagari fonts, and custom animation utilities."
+}

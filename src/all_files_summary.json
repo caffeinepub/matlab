@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Motoko actor implementing an English-to-Hindi dictionary with 10 pre-populated word pairs, supporting case-insensitive exact search and prefix-based partial matching.",
+  "feature_evidence.json": "Feature evidence report documenting implementation of clean dictionary UI, authentication removal, warm educational theme, and bilingual result display with high confidence.",
+  "frontend-file-summaries.txt": "JSON summary of frontend files describing React Query hooks, main app component, search/result/suggestion components, and styling with warm amber theme and Devanagari font support.",
+  "frontend/index.css": "Tailwind CSS base styles defining OKLCH color variables for light/dark modes with warm amber/orange palette and border/background utilities.",
+  "frontend/index.html": "HTML entry point with 'matlab' title, root div, and module script loading main.tsx.",
+  "frontend/src/App.tsx": "Main React app with search state management, background pattern, header with logo, search bar with suggestions, result display, and welcome message with warm gradient theme.",
+  "frontend/src/components/ResultDisplay.tsx": "Card component displaying search results with loading spinner, not-found message, or bilingual word/translation pairs with English prominently and Hindi in Devanagari with animations.",
+  "frontend/src/components/SearchBar.tsx": "Input component with search icon, auto-focus, clear button, loading spinner, escape key handler, and amber-themed styling with smooth transitions.",
+  "frontend/src/components/SuggestionList.tsx": "Grid of clickable suggestion buttons (max 8) with staggered animations, chevron icons, and hover effects for selecting partial matches.",
+  "frontend/src/hooks/useActor.ts": "React Query hook managing backend actor creation with Internet Identity authentication, returning anonymous actor when unauthenticated and invalidating queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication with AuthClient, managing login state, identity storage, and delegation validation.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for searching words and fetching partial matches from the backend actor with infinite stale time for dictionary data.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom color palette (light/dark modes), Devanagari font support, and animation keyframes for fade-in, slide, and zoom effects.",
+  "frontend/src/main.tsx": "Application entry point that renders the root component wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom OKLCH colors, border radius variables, Hindi font family, and animation keyframes for UI transitions.",
+  "project_state.json": "Project metadata defining an offline English-to-Hindi dictionary app with no authentication, featuring existing UI/search features and pending backend database implementation requests."
+}

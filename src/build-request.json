@@ -1,0 +1,140 @@
+{
+  "kind": "build_request",
+  "title": "Create offline English-to-Hindi dictionary application",
+  "projectName": "Matlab Dictionary",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a comprehensive English-to-Hindi dictionary database in the backend with thousands of English words and their Hindi translations stored in stable memory to ensure offline availability",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "english dictionary including almost all the English words meaning in hindi",
+          "work totally without any internet connection"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores a large collection of English words with Hindi meanings",
+        "Dictionary data persists in stable memory across canister upgrades",
+        "All dictionary lookups work without external API calls"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a search function in the backend that accepts an English word and returns its Hindi meaning, supporting case-insensitive matching and partial word suggestions",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "english dictionary including almost all the English words meaning in hindi"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Search function returns exact Hindi translation for valid English words",
+        "Search is case-insensitive",
+        "System provides word suggestions for partial matches"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build a simple, clean dictionary interface with a prominent search bar, instant results display, and smooth animations for search interactions",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "simple and easy to use",
+          "user friendly with simple and animated UI"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Search bar is clearly visible and easy to use",
+        "Search results appear instantly as user types",
+        "UI includes smooth transitions and animations",
+        "Interface is intuitive without requiring instructions"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Remove all authentication requirements and ensure the application is accessible immediately without any login or account creation",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "without any login requirement or any account creation requirement"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Application loads directly to the dictionary interface",
+        "No login prompts or authentication flows are present",
+        "All features are immediately accessible"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Design a visually appealing interface with a warm, educational theme using soft colors and gentle animations that enhance usability without overwhelming users",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "user friendly with simple and animated UI"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme is warm and inviting, avoiding blue/purple defaults",
+        "Typography is clear and readable",
+        "Animations are subtle and purposeful",
+        "Overall design feels cohesive and professional"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Display search results with clear formatting showing the English word prominently and its Hindi translation in Devanagari script with proper font support",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "user-msg-1"
+        ],
+        "quotes": [
+          "English words meaning in hindi"
+        ]
+      },
+      "acceptanceCriteria": [
+        "English words are displayed clearly",
+        "Hindi translations render correctly in Devanagari script",
+        "Font choices support proper Hindi character display",
+        "Layout clearly distinguishes between English and Hindi text"
+      ]
+    }
+  ],
+  "constraints": [
+    "Application must function entirely offline without internet connectivity",
+    "No user authentication or account creation features",
+    "All dictionary data must be stored in the backend, not fetched from external APIs"
+  ],
+  "nonGoals": [
+    "User accounts or personalization features",
+    "Online synchronization or cloud backup",
+    "Hindi-to-English reverse lookup (unless explicitly requested later)",
+    "Audio pronunciation features",
+    "Example sentences or usage context"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dictionary book icon illustration with warm colors for app branding (dictionary-icon.dim_256x256.png)",
+      "Decorative background pattern with subtle educational motifs (background-pattern.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

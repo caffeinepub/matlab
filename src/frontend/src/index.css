@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Warm educational color palette - Light mode */
+        --background: 0.98 0.02 60;
+        --foreground: 0.25 0.04 40;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.04 40;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.04 40;
+        
+        --primary: 0.65 0.15 45;
+        --primary-foreground: 0.98 0.02 60;
+        
+        --secondary: 0.95 0.03 55;
+        --secondary-foreground: 0.35 0.06 40;
+        
+        --muted: 0.96 0.02 55;
+        --muted-foreground: 0.55 0.04 45;
+        
+        --accent: 0.92 0.05 50;
+        --accent-foreground: 0.35 0.06 40;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        --border: 0.90 0.03 50;
+        --input: 0.90 0.03 50;
+        --ring: 0.65 0.15 45;
+        
+        --chart-1: 0.70 0.18 45;
+        --chart-2: 0.65 0.20 35;
+        --chart-3: 0.75 0.15 55;
+        --chart-4: 0.60 0.22 40;
+        --chart-5: 0.80 0.12 50;
+    }
+
+    .dark {
+        --background: 0.20 0.04 40;
+        --foreground: 0.95 0.02 60;
+        
+        --card: 0.25 0.04 40;
+        --card-foreground: 0.95 0.02 60;
+        
+        --popover: 0.22 0.04 40;
+        --popover-foreground: 0.95 0.02 60;
+        
+        --primary: 0.85 0.08 55;
+        --primary-foreground: 0.25 0.04 40;
+        
+        --secondary: 0.30 0.05 42;
+        --secondary-foreground: 0.95 0.02 60;
+        
+        --muted: 0.32 0.04 42;
+        --muted-foreground: 0.65 0.04 50;
+        
+        --accent: 0.40 0.06 45;
+        --accent-foreground: 0.95 0.02 60;
+        
+        --destructive: 0.65 0.20 30;
+        --destructive-foreground: 0.25 0.04 40;
+        
+        --border: 0.35 0.04 42;
+        --input: 0.35 0.04 42;
+        --ring: 0.60 0.10 50;
+        
+        --chart-1: 0.65 0.18 45;
+        --chart-2: 0.70 0.15 55;
+        --chart-3: 0.60 0.20 40;
+        --chart-4: 0.75 0.12 50;
+        --chart-5: 0.55 0.22 35;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    /* Hindi text styling */
+    .hindi-text {
+        font-family: 'Noto Sans Devanagari', 'Mangal', 'Devanagari MT', sans-serif;
+        font-feature-settings: 'kern' 1;
+        letter-spacing: 0.01em;
+    }
+    
+    /* Smooth animations */
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    
+    @keyframes slide-in-from-top {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes slide-in-from-bottom {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes slide-in-from-left {
+        from {
+            opacity: 0;
+            transform: translateX(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    @keyframes slide-in-from-right {
+        from {
+            opacity: 0;
+            transform: translateX(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    @keyframes zoom-in {
+        from {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+    
+    .animate-in {
+        animation-fill-mode: both;
+    }
+    
+    .fade-in {
+        animation-name: fade-in;
+        animation-duration: 0.5s;
+    }
+    
+    .slide-in-from-top {
+        animation-name: slide-in-from-top;
+        animation-duration: 0.4s;
+    }
+    
+    .slide-in-from-bottom {
+        animation-name: slide-in-from-bottom;
+        animation-duration: 0.5s;
+    }
+    
+    .slide-in-from-left {
+        animation-name: slide-in-from-left;
+        animation-duration: 0.4s;
+    }
+    
+    .slide-in-from-right {
+        animation-name: slide-in-from-right;
+        animation-duration: 0.4s;
+    }
+    
+    .zoom-in {
+        animation-name: zoom-in;
+        animation-duration: 0.4s;
+    }
+    
+    .delay-100 {
+        animation-delay: 100ms;
+    }
+    
+    .delay-150 {
+        animation-delay: 150ms;
+    }
+    
+    .delay-200 {
+        animation-delay: 200ms;
+    }
+    
+    .delay-300 {
+        animation-delay: 300ms;
+    }
+    
+    .delay-500 {
+        animation-delay: 500ms;
+    }
+    
+    .duration-300 {
+        animation-duration: 300ms;
+    }
+    
+    .duration-500 {
+        animation-duration: 500ms;
+    }
+    
+    .duration-700 {
+        animation-duration: 700ms;
+    }
+    
+    .duration-1000 {
+        animation-duration: 1000ms;
+    }
+}
